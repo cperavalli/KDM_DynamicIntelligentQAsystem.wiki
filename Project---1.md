@@ -31,10 +31,13 @@ Finally the Q/A Application give the answers for the questions posed by the huma
 ## Data Sets
 
 For this project we have chosen two datasets from the given data sets lists. Those two data sets are:
-•	BBCSport
+
+1. BBCSport
                   <a>http://mlg.ucd.ie/datasets/bbc.html</a>
-•	WikiRef220
+
+2. WikiRef220
                   <a>http://mklab.iti.gr/files/WikiRef_dataset.zip</a>
+
 In BBCSports, we have so many interesting topics on sports like athletics, Cricket, Football, Rugby and Tennis. Here, we mainly focused on the Cricket topic because that topic has many interesting things to know.
 WikiRef220 data set have data about the Barack Obama, Financial Crisis, Elections, Airlines, Parris attacks. By this we can get to know some interesting this which are going around the world and somethings about the famous personalities.
 
