@@ -86,6 +86,7 @@ Classification(Naive Base, Decision Tree, Random Forest Algorithms) :
 **f.	Knowledge Graph:**
 
 Knowledge graph doesn’t have specific design, the difference between different knowledge graphs is the way they handle data like the type of data
+
 [[https://github.com/Chaitanyaperavali/KDM_DynamicIntelligentQAsystem/blob/master/Documentation/Project2_Documentation/Screenshots/knowledgegraph.jpeg]]
  
 **g.	Questions and Answers**
