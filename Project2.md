@@ -81,7 +81,7 @@ KMeans Clustering:
  [[https://github.com/Chaitanyaperavali/KDM_DynamicIntelligentQAsystem/blob/master/Documentation/Project2_Documentation/Screenshots/cluestrring-wf.png]]
 
 Classification(Naive Base, Decision Tree, Random Forest Algorithms) :
-[[https://github.com/Chaitanyaperavali/KDM_DynamicIntelligentQAsystem/blob/master/Documentation/Project2_Documentation/Screenshots/cluestrring-wf.png]]
+[[https://github.com/Chaitanyaperavali/KDM_DynamicIntelligentQAsystem/blob/master/Documentation/Project2_Documentation/Screenshots/classification%20-wf.png]]
 
 **f.	Knowledge Graph:**
 
