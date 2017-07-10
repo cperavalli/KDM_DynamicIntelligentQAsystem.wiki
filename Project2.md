@@ -87,12 +87,11 @@ Classification(Naive Base, Decision Tree, Random Forest Algorithms) :
 
 Knowledge graph doesn’t have specific design, the difference between different knowledge graphs is the way they handle data like the type of data
 
-[[https://github.com/Chaitanyaperavali/KDM_DynamicIntelligentQAsystem/blob/master/Documentation/Project2_Documentation/Screenshots/knowledgegraph.jpeg]]
+![](https://github.com/Chaitanyaperavali/KDM_DynamicIntelligentQAsystem/blob/master/Documentation/Project2_Documentation/Screenshots/knowledgegraph.jpeg)
  
 **g.	Questions and Answers**
 
- [[https://github.com/Chaitanyaperavali/KDM_DynamicIntelligentQAsystem/blob/master/Documentation/Project2_Documentation/Screenshots/qadesign.jpeg]]
-
+![](https://github.com/Chaitanyaperavali/KDM_DynamicIntelligentQAsystem/blob/master/Documentation/Project2_Documentation/Screenshots/qadesign.jpeg)
 ### 8.	Implementation
 **a.	Using NLP:**
 NLP is a procedure which we have used for processing information given in natural language by the user. Here, NLP takes the users natural language data as input and converts that data into the machine readable format.
